@@ -22,3 +22,21 @@ https://itsfoss.com/apt-vs-apt-get-difference/
 6. Install succeed:
  julia --version
  julia version 1.3.1
+
+
+Jan. 12
+
+* Atom installation, see:
+
+https://flight-manual.atom.io/getting-started/sections/installing-atom/
+* Follow http://docs.junolab.org/latest/man/installation/
+*  Starting Julia...
+ [ Info: Precompiling Atom [c52e3926-4ff0-5f6e-af25-54175e0327b1]
+               _
+   _       _ _(_)_     |  Documentation: https://docs.julialang.org
+  (_)     | (_) (_)    |
+   _ _   _| |_  __ _   |  Type "?" for help, "]?" for Pkg help.
+  | | | | | | |/ _` |  |
+  | | |_| | | | (_| |  |  Version 1.3.1 (2019-12-30)
+ _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org/ release
+|__/                   |
